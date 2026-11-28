@@ -14,5 +14,5 @@ jobs:
         uses: blackironj/productive-box@master
         env:
           GH_TOKEN: ${{ secrets.GH_TOKEN }}
-          GIST_ID: 여기에_1단계에서_복사한_GIST_ID_붙여넣기
+          GIST_ID: 5eda7242e5e20682525a5da6e60eb4c4
           TIMEZONE: Asia/Seoul
